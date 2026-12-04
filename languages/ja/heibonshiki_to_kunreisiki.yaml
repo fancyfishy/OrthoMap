@@ -1,0 +1,15 @@
+direction: heibonshiki -> kunreisiki
+rules:
+  sh:
+    - {to: sy, not_before: i}
+    - {to: s}
+  ch:
+    - {to: ty, not_before: i}
+    - {to: t}
+  j:
+    - {to: zy, not_before: i}
+    - {to: z}
+  ts:
+    - {to: t}
+  f:
+    - {to: h}

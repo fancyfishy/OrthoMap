@@ -1,0 +1,28 @@
+direction: heibonshiki -> ipa
+# ch/sh 是单独辅音而不是 c+h 什么的。ひゃ 的 y 去掉而改变 h 得到 ça。
+rules:
+  sh:
+    - {to: "ɕ"}
+  ch:
+    - {to: "tɕ"}
+  j:
+    - {to: "dʑ"}
+  ts:
+    - {to: ts}
+  f:
+    - {to: "ɸ"}
+  y:
+    - {to: "", after: h}
+    - {to: j}
+  h:
+    - {to: "ç", before: [i, y]}
+    - {to: h}
+  z:
+    - {to: dz}
+  n:
+    - {to: m, before: $bilabial}
+    - {to: n}
+  u:
+    - {to: "ɯ"}
+  r:
+    - {to: "ɾ"}

@@ -1,0 +1,23 @@
+direction: kunreisiki -> heibonshiki
+# ぢ/づ 写成 di/du。平文式里它们和 じ/ず 撞了，都是 ji/zu，转回去时这个确实没办法分了
+rules:
+  y:
+    - {to: "", after: [s, t, z, d]}
+    - {to: y}
+  s:
+    - {to: sh, before: [i, y]}
+    - {to: s}
+  t:
+    - {to: ch, before: [i, y]}
+    - {to: ts, before: u}
+    - {to: t}
+  z:
+    - {to: j, before: [i, y]}
+    - {to: z}
+  d:
+    - {to: j, before: [i, y]}
+    - {to: z, before: u}
+    - {to: d}
+  h:
+    - {to: f, before: u}
+    - {to: h}

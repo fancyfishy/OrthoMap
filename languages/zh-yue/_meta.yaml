@@ -1,0 +1,14 @@
+name: "Cantonese"
+casefold: true
+description: |
+  Conversion between standard Jyut Ping and a shortened version . The shortened version is used by FancyFishy herself for convenient handwritten ruby.
+  粤拼标准版和短粤拼互转。短粤拼是 FancyFishy 自用的方便给汉字上方手写标音的拼法。
+
+nodes:
+  ortho-1:
+    label: "Jyut Ping / 粤拼"
+    inventory: [aa, a, e, i, o, u, eo, oe, yu, b, p, m, f, d, t, n, l, g, k, ng, h, z, c, s, j, w, gw, kw, "1", "2", "3", "4", "5", "6"]
+
+  ortho-2:
+    label: "Jyut Ping (Shortened) / 短粤拼"
+    inventory: [a, ä, e, i, o, u, ö, ü, ŋ, b, p, m, f, d, t, n, l, g, k, ŋ, h, z, c, s, y, w, gw, kw, "¹", "²", "³", "⁴", "⁵", "⁶"]

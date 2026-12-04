@@ -1,0 +1,34 @@
+direction: ortho-1 -> ortho-2
+rules:
+  "yu":
+    - {to: ü}
+  "j":
+    - {to: "", before: [i, yu]}
+    - {to: y}
+  "w":
+    - {to: "", before: u}
+    - {to: w}
+  "aa":
+    - {to: a}
+  "a":
+    - {to: ä}
+  "eo":
+    - {to: ö}
+  "oe":
+    # eo、oe 按较老的观点当作同一音位，写成 ö。特例拟声词 oet 中仍写 oe。
+    - {to: oe, before: "t"}
+    - {to: ö}
+  "ng":
+    - {to: ŋ}
+  "1":
+    - {to: "¹"}
+  "2":
+    - {to: "²"}
+  "3":
+    - {to: "³"}
+  "4":
+    - {to: "⁴"}
+  "5":
+    - {to: "⁵"}
+  "6":
+    - {to: "⁶"}

@@ -1,0 +1,20 @@
+name: "日语"
+casefold: true
+description: >
+  训令式罗马字、平文式罗马字之间互转，以及转换成宽式 IPA。
+
+nodes:
+  ipa:
+    label: "IPA"
+    inventory: [k, s, t, "ts", "tɕ", "ɕ", n, h, "ç", "ɸ", m, j, r, w, g, "dz", "dʑ", d, b, p, a, i, "ɯ", e, o]
+  kunreisiki:
+    label: "训令式罗马字"
+    inventory: [k, s, t, n, h, m, y, r, w, g, z, d, b, p, a, i, u, e, o]
+  heibonshiki:
+    label: "平文式罗马字"
+    inventory: [k, s, t, n, h, m, y, r, w, g, z, d, b, p, f, j, sh, ch, ts, a, i, u, e, o]
+
+classes:  #分类标签，在映射配置里可以用类似 $bilabial 指代整个分类
+  bilabial: [b, p, m]
+  # tɕa、ɕa 这类拗音后面的元音。i 不算，因为 ti 是 tɕi，不是 tyi。
+  yoon: [a, "ɯ", e, o]

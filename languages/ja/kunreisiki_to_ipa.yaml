@@ -1,0 +1,30 @@
+direction: kunreisiki -> ipa
+
+rules:
+  y:
+    - {to: "", after: [t, s, h, z, d]}  # t/s/h/z/d 后面的 y 去掉，只用于将辅音变为腭化变体：tya > tɕa，而不是 tja
+    - {to: j}
+  t:
+    - {to: "tɕ", before: [i, y]}
+    - {to: ts, before: u}
+    - {to: t}
+  s:
+    - {to: "ɕ", before: [i, y]}
+    - {to: s}
+  h:
+    - {to: "ç", before: [i, y]}
+    - {to: "ɸ", before: u}
+    - {to: h}
+  z:
+    - {to: "dʑ", before: [i, y]}
+    - {to: dz}
+  d:
+    - {to: "dʑ", before: [i, y]}
+    - {to: d}
+  n:
+    - {to: m, before: $bilabial}
+    - {to: n}
+  u:
+    - {to: "ɯ"}
+  r:
+    - {to: "ɾ"}
